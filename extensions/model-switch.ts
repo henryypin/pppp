@@ -2,8 +2,8 @@ import type { ExtensionAPI } from "@earendil-works/pi-coding-agent";
 
 // /pro and /flash switch the session model and pin thinking to xhigh.
 const SWITCHES: Record<string, { provider: string; id: string }> = {
-  pro: { provider: "ollama-cloud", id: "deepseek-v4-pro:0813" },
-  flash: { provider: "ollama-cloud", id: "deepseek-v4.1-flash:1017" },
+  pro: { provider: "ollama-cloud", id: "kimi-k3.1-pro" },
+  flash: { provider: "ollama-cloud", id: "deepseek-v4.1-flash:1214" },
 };
 
 export default function (pi: ExtensionAPI) {
